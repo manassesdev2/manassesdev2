@@ -1,43 +1,20 @@
-## Olá, sou <strong>Manassés Almeida!</strong>
-## You are welcome!</strong>
-##
+## Olá, sou Manassés Almeida 👋
 
-<!-- Gif Traço -->
-<p align="center">
-    <img src="https://user-images.githubusercontent.com/57417305/81239377-13bd3c00-8fdb-11ea-9567-30a27becb1bf.gif">
+**Consultant | Administrative Assistant** em Campina Grande/PB.
 
-[![Linkedin Badge](https://img.shields.io/badge/-LinkedIn-blue?style=for-the-badge&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/devmanasses/)](https://www.linkedin.com/in/devmanasses/)
-[![Google Sites Badge](https://img.shields.io/badge/-%20Site-gray?style=for-the-badge&logo=google-sites&logoColor=white)](https://sites.google.com/view/manassesalmeida/)
-[![Gmail Badge](https://img.shields.io/badge/-Gmail-c14438?style=for-the-badge&logo=Gmail&logoColor=white&link=mailto:manasses2@gmail.com)](mailto:manasses2@gmail.com)
+- 🏢 Assistente Administrativo no **SEST SENAT** — apoio a RH, compras, financeiro e atendimento interno e externo
+- 🧭 Consultor na **Almeida Consultoria** — estratégia e gestão, dados e tecnologia (BI), pessoas e comercial, para empresas e órgãos públicos
+- 🎓 Bacharel em Administração, especialização em Gestão Pública (UEPB), MBA em Big Data e IA em andamento (UniCesumar)
 
-<code><img height="32" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/javascript/javascript.png" alt="Javascript"/></code>
-<code><img height="32" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/typescript/typescript.png" alt="Typescript"/></code>
-<code><img height="32" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/python/python.png" alt="Python"/></code>
-<code><img height="32" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/ruby/ruby.png" alt="Ruby"/></code>
-<code><img height="32" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/nodejs/nodejs.png" alt="Nodejs"/></code>
-<code><img height="32" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/html/html.png" alt="HTML5"/></code>
-<code><img height="32" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/css/css.png" alt="CSS"/></code>
-<code><img height="32" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/react/react.png" alt="React"/></code>
-<img src="https://raw.githubusercontent.com/MicaelliMedeiros/micaellimedeiros/master/image/computer-illustration.png" min-width="400px" max-width="400px" width="400px" align="right" alt="Computador iuriCode">
+Uso tecnologia a serviço da gestão: organizo informações, analiso dados e melhoro processos para decidir com clareza.
 
-##
-<p align="left"> 
-💼 Profissional apaixonado pela Tecnologia da Informação. 
+### Ferramentas
+Python · SQL · Excel avançado · Power BI · JavaScript/TypeScript · React · Node.js
 
-  🎯 Síntese de Qualificações Profissionais:
+### Projetos em destaque
+- **Nanpure (Sudoku)** — jogo em React/TypeScript · [demo](https://nanpure.vercel.app/)
+- **Labook Backend** — API de rede social em TypeScript
+- **Pokédex** — React consumindo API pública
 
-Cursando Gestão da Tecnologia da Informação (Unicesumar), Técnico em Desenvolvimento de Software, Bacharel em Administração  e Pós Graduando em Gestão Pública (UEPB). Experiências com Desenvolvimento de softwares, habilidades em HTML, CSS, Python, Ruby, Javascript e React.JS.
-Amplo conhecimento em Tecnologia da Informação, Área Comercial, Orientação Educacional, Planejamento Estratégico, Administração e Análise de Procedimentos Operacionais.
-Comunicação básica em Inglês, Espanhol e Libras.
-Engajado em trabalhos voluntários de apoio assistencial, oferecendo suporte a grupos vulneráveis, enfermos, idosos, PCDs, crianças e adolescentes.
-<!--![Snake animation](https://github.com/jnthmota/jnthmota/blob/output/github-contribution-grid-snake.gif)-->
-![Snake animation](https://github.com/jnthmota/jnthmota/blob/output/github-contribution-grid-snake.svg)
-## 🔭 Projetos
-## Nanpure in React https://nanpure.vercel.app/
-## React e API's  https://github.com/manassesdev2/projeto-pokedex
-## Front React  https://github.com/manassesdev2/projeto-front-react
-## Introdução Web JavaScript  https://github.com/manassesdev2/repos-projeto-js
-## Projeto Labecommerce  https://github.com/manassesdev2/labecommerce-backend
-## Projeto Labook  https://github.com/manassesdev2/labook-backend
-----
-
+### Contato
+[LinkedIn](https://www.linkedin.com/in/devmanasses/) · [Almeida Consultoria](https://www.linkedin.com/company/almeidaconsultoria1/)
